@@ -1,5 +1,7 @@
 # NEURAL Connect Admin
 
+![NEURAL Connect Admin](assets/banner-animated.svg)
+
 A self-hosted remote support and remote monitoring & management (RMM) platform - your own
 ScreenConnect-style portal, running entirely on infrastructure you control.
 
